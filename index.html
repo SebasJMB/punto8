@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+
+    .contenedor {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(6, 150px);
+    gap: 8px;
+    }
+
+    .contenedor div {
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        
+    }
+    
+.div1 {
+    grid-column:  span 2 / span 1;
+    grid-row: span 4 / span 1;
+    background-image: url(1.jpg);
+}
+
+.div2 {
+    grid-column: 3 / span 1;
+    grid-row: span 2 / span 2;
+    background-image: url(5.jpg);
+}
+
+.div3 {
+    grid-column: 4 / span 1;
+    grid-row: 1 / span 2;
+    background-image: url(3.jpg);
+}
+
+.div4 {
+    grid-column: 3 / span 2;
+    grid-row: 3 / span 4;
+    background-image: url(4.jpg);
+}
+
+.div5 {
+    grid-column: 1 / span 1;
+    grid-row: 5 / span 2;
+    background-image: url(5.jpg);
+}
+
+.div6 {
+    grid-column: 2 / span 1;
+    grid-row: 5 /span 2;
+    background-image: url(6.jpg);
+}
+    </style>
+</head>
+<body>
+
+    
+    <div class="contenedor">
+        <div class="div1"></div>
+        <div class="div2"></div>
+        <div class="div3"></div>
+        <div class="div4"></div>
+        <div class="div5"></div>
+        <div class="div6"></div>
+    </div>
+</body>
+</html>
